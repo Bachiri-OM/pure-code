@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/bootstrap.css">
+    <link rel="stylesheet" href="./style/style.css">
+    <title>User Directory</title>
+</head>
+<body>
+    <main class="container py-5">
+        <div id="box" class="card shadow-sm mb-4 mx-auto">
+            <div class="card-body">
+                <h1 class="h4 mb-3">Add Person</h1>
+                <form id="user-form" novalidate>
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Your name</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            placeholder="Full Name"
+                            id="name"
+                            name="name"
+                            required
+                            autocomplete="name"
+                        >
+                        <div class="invalid-feedback">Please enter a name.</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="age" class="form-label">Your age</label>
+                        <input
+                            type="number"
+                            class="form-control"
+                            placeholder="e.g. 28"
+                            id="age"
+                            name="age"
+                            min="0"
+                            max="130"
+                            required
+                        >
+                        <div class="invalid-feedback">Please enter a valid age (0–100).</div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn_submit">Submit</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="table-responsive card shadow-sm">
+            <table class="table table-striped table-hover align-middle mb-0">
+                <thead class="table-dark">
+                    <tr>
+                        <th scope="col">Name</th>
+                        <th scope="col">Age</th>
+                        <th scope="col" class="text-end">Action</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body"></tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="main.js" defer></script>
+</body>
+</html>
+    
+</body>
+</html>
